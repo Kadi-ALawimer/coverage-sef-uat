@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <!-- Coverage × SEF Awards — trophy motion graphic (after the official faceted SEF Awards trophy) -->
+  <style>
+    .f, .base { transform-box: fill-box; transform-origin: center; }
+    .f { animation: facetIn 1.4s cubic-bezier(.16,1,.3,1) both; }
+    .f1 { animation-delay: .1s; --dx: -160px; --dy: -120px; --r: -20deg; }
+    .f2 { animation-delay: .25s; --dx: -220px; --dy: 40px; --r: 24deg; }
+    .f3 { animation-delay: .4s; --dx: 200px; --dy: -160px; --r: -28deg; }
+    .f4 { animation-delay: .55s; --dx: 220px; --dy: 120px; --r: 22deg; }
+    .base { animation: baseIn 1s cubic-bezier(.16,1,.3,1) both; }
+    .edge { animation: fade .8s 1s both; }
+    .sweep { transform: skewX(-20deg) translateX(-60px); animation: sweep 3.6s ease-in-out 1.6s infinite; }
+    .glow { transform-origin: 540px 560px; animation: pulse 4s ease-in-out infinite; }
+    .turn { transform-origin: 540px 600px; animation: turn 6s ease-in-out 1.8s infinite; }
+    .ray { transform-origin: 540px 300px; animation: rays 40s linear infinite; }
+    .plate { animation: rise .9s cubic-bezier(.16,1,.3,1) both; }
+    .p1 { animation-delay: .0s } .p2 { animation-delay: .1s } .p3 { animation-delay: .2s }
+    .spark { animation: twinkle 2.4s ease-in-out infinite; }
+    @keyframes facetIn { from { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(.5); } }
+    @keyframes baseIn { from { opacity: 0; transform: translateY(60px) scaleX(.6); } }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes sweep { 0% { transform: skewX(-20deg) translateX(-60px); } 55%, 100% { transform: skewX(-20deg) translateX(170px); } }
+    @keyframes pulse { 50% { opacity: .6; transform: scale(1.08); } }
+    @keyframes turn { 0%, 100% { transform: scaleX(1) translateY(0); } 25% { transform: scaleX(.88) translateY(-8px); } 75% { transform: scaleX(.94) translateY(-4px); } }
+    @keyframes rays { to { transform: rotate(360deg); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(40px); } }
+    @keyframes twinkle { 50% { opacity: .15; } }
+  </style>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#6b34c8"/><stop offset=".55" stop-color="#2d1d45"/><stop offset="1" stop-color="#191323"/></radialGradient>
+    <radialGradient id="gl"><stop offset="0" stop-color="#c78438" stop-opacity=".55"/><stop offset=".5" stop-color="#8f44fc" stop-opacity=".2"/><stop offset="1" stop-color="#8f44fc" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cone" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d29e63" stop-opacity="0"/><stop offset=".3" stop-color="#d29e63" stop-opacity=".22"/><stop offset="1" stop-color="#c78438" stop-opacity=".03"/></linearGradient>
+    <linearGradient id="tA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d29e63"/><stop offset=".5" stop-color="#cc904c"/><stop offset="1" stop-color="#9f6828"/></linearGradient>
+    <linearGradient id="tB" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b581c"/><stop offset=".55" stop-color="#4a2d0c"/><stop offset="1" stop-color="#1f1206"/></linearGradient>
+    <linearGradient id="tC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c78438"/><stop offset="1" stop-color="#8b581c"/></linearGradient>
+    <linearGradient id="tD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a240a"/><stop offset="1" stop-color="#140c04"/></linearGradient>
+    <linearGradient id="tS" x1="0" x2="1"><stop offset="0" stop-color="#fff4e6" stop-opacity="0"/><stop offset=".5" stop-color="#fff4e6" stop-opacity=".6"/><stop offset="1" stop-color="#fff4e6" stop-opacity="0"/></linearGradient>
+    <linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#8b581c"/><stop offset=".5" stop-color="#cc904c"/><stop offset="1" stop-color="#8b581c"/></linearGradient>
+    <clipPath id="tK"><polygon points="30,8 70,32 75,79 53,132 34,132"/></clipPath>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <g class="ray" opacity=".18" stroke="#c78438" stroke-width="2">
+    <line x1="540" y1="-300" x2="540" y2="900"/><line x1="540" y1="-300" x2="540" y2="900" transform="rotate(30 540 300)"/><line x1="540" y1="-300" x2="540" y2="900" transform="rotate(60 540 300)"/>
+    <line x1="540" y1="-300" x2="540" y2="900" transform="rotate(90 540 300)"/><line x1="540" y1="-300" x2="540" y2="900" transform="rotate(120 540 300)"/><line x1="540" y1="-300" x2="540" y2="900" transform="rotate(150 540 300)"/>
+  </g>
+  <polygon points="500,0 580,0 800,900 280,900" fill="url(#cone)"/>
+  <circle class="glow" cx="540" cy="560" r="360" fill="url(#gl)"/>
+  <g class="spark" fill="#d29e63"><polygon points="200,260 210,280 190,280"/><polygon points="880,220 888,236 872,236"/><polygon points="820,620 830,640 810,640"/><polygon points="240,700 248,716 232,716"/></g>
+  <!-- podium plates (official stage) -->
+  <polygon class="plate p1" points="240,880 840,880 880,940 200,940" fill="url(#pg)"/>
+  <polygon class="plate p2" points="290,830 790,830 820,880 260,880" fill="#221731" stroke="#c78438" stroke-opacity=".6"/>
+  <polygon class="plate p3" points="340,786 740,786 766,830 314,830" fill="url(#pg)"/>
+  <!-- trophy -->
+  <g class="turn"><g transform="translate(355 150) scale(3.7)">
+    <g class="base"><polygon points="23,132 77,132 80,139 20,139" fill="url(#tA)"/><rect x="24" y="139" width="52" height="18" fill="url(#tD)"/><rect x="24" y="139" width="52" height="1.2" fill="#d29e63" opacity=".7"/></g>
+    <polygon class="f f1" points="30,8 70,32 66,92 46,132 34,132" fill="url(#tB)"/>
+    <polygon class="f f2" points="30,8 41,30 43,96 34,132" fill="url(#tA)"/>
+    <polygon class="f f3" points="41,30 65,60 43,96" fill="url(#tA)"/>
+    <polygon class="f f4" points="65,60 75,79 53,132 46,132 43,96" fill="url(#tC)"/>
+    <polyline class="edge" points="30,8 41,30 65,60 75,79" fill="none" stroke="#fff4e6" stroke-opacity=".55" stroke-width=".7"/>
+    <g clip-path="url(#tK)"><rect class="sweep" x="0" y="0" width="26" height="160" fill="url(#tS)"/></g>
+  </g></g>
+</svg>
